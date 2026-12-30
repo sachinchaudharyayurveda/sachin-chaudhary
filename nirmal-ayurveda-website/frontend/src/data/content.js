@@ -231,12 +231,12 @@ export const copy = {
       "Real courses, real day counts — adjusted at follow-up as the Vaidya tracked each patient's response.",
     testimonials_items: [
       {
-        name: "Rameshwar Patidar",
-        city: "Indore",
-        concern: "Acidity & indigestion",
-        duration: "~21 days",
+        name: "Pradeep Agrawal",
+        city: "Jalgaon",
+        concern: "Piles & Fissure",
+        duration: "~1 year",
         quote:
-          "Ten years of acidity pills, and nothing lasted. Vaidya ji ground a chooran for my own body — within three weeks my mornings felt normal again.",
+          "I was suffering from piles and fissure since last 2 years,with Dr.Sachin's ayurvedic treatment for about 8 months, my problem was completely solved.",
       },
       {
         name: "Sunita Sharma",
